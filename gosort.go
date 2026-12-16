@@ -1,5 +1,5 @@
 // Omer Faruk Boyraz 241ADB161
-// Resources used: RTU lab instructions and starter files; w3schools
+// Resources used: RTU lab instructions and starter files
 
 package main
 

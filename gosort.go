@@ -1,5 +1,5 @@
 // Omer Faruk Boyraz 241ADB161
-// Resources used: RTU lab instructions and starter files
+// Resources used: RTU lab instructions and starter files, ChatGpt : https://chatgpt.com/share/6b22471f-2728-83eb-b9bc-029e248b7b6d, w3schools.
 
 package main
 
